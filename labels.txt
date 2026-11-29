@@ -1,0 +1,4 @@
+0 Dada Ayam
+1 Telur Rebus
+2 Nasi Putih
+3 Gorengan
